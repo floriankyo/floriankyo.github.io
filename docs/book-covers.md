@@ -4,6 +4,7 @@
 
 | 书籍 | 所用版本 | 来源页面 | 图片 |
 | --- | --- | --- | --- |
+| 我在北京送快递 | 胡安焉著，湖南文艺出版社 2023 年版，ISBN 9787572609268 | [豆瓣书页](https://book.douban.com/subject/36150423/) | [原图](https://img3.doubanio.com/view/subject/l/public/s34522268.jpg) |
 | Useful Not True | Derek Sivers 英文版，橙色封面 | [作者官网](https://sive.rs/u) | [原图](https://m.sive.rs/images/DerekSivers-cover-UsefulNotTrue-400x640.jpg) |
 | 1984 | Signet 英文版，75 周年封面，ISBN 9780451524935 | [出版方书页](https://www.penguinrandomhouseretail.com/book/?isbn=9780451524935) | [原图](https://images.penguinrandomhouse.com/cover/9780451524935) |
 | 走出孤独：阿德勒孤独十五讲 | 胡慎之编译，天地出版社 2019 年版，ISBN 9787545550887 | [豆瓣书页](https://book.douban.com/subject/34853881/) | [原图](https://img3.doubanio.com/view/subject/l/public/s33506743.jpg) |
